@@ -6,7 +6,7 @@
     "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701011830/MusicPlayer-v1.0.2701011830-universal.apk",
     "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701011830/MusicPlayer-v1.0.2701011830-universal.apk"
   ],
-  "changelog": "v1.0.2701011830 (2027-01-01)\n• 新增: 交互签名并隔离发布快照\n• 修复: 接入同源高潮区间元数据（v10 双参数桥，旧版插件自动回退）\n• 修复: 通用试听节点与同步重入边界\n• 新增: 增加ABI发布资产校验与纯元数据汇合\n• 新增: 按设备ABI选择明确独立安装包并保留旧更新路径\n• 修复: 定时播完再停与退出信号竞态",
+  "changelog": "v1.0.2701011830 (2027-01-01)\n• 新增: 交互签名并隔离发布快照\n• 修复: 接入同源高潮区间元数据（严格校验，旧版自动回退）\n• 修复: 通用试听节点与同步重入边界\n• 新增: 增加ABI发布资产校验与纯元数据汇合\n• 新增: 按设备ABI选择明确独立安装包并保留旧更新路径\n• 修复: 定时播完再停与退出信号竞态",
   "force": false,
   "minRequiredCode": 0,
   "artifacts": [
