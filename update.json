@@ -1,12 +1,12 @@
 {
-  "versionCode": 92,
-  "versionName": "1.0.2701020931",
+  "versionCode": 94,
+  "versionName": "1.0.2701021259",
   "downloadUrls": [
-    "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-universal.apk",
-    "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-universal.apk",
-    "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-universal.apk"
+    "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-universal.apk",
+    "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-universal.apk",
+    "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-universal.apk"
   ],
-  "changelog": "v1.0.2701020931 (2027-01-02)\n• 修复: 试听时播放条上仍显示高潮区间标记的问题\n• 新增: 在线试听支持循环播放，且不会打断原来的播放进度与状态\n• 优化: 酷狗歌曲的高潮试听定位更准确\n• 修复: 在线试听/长按试听偶发起播异常或连续触发时相互干扰的问题\n• 优化: 内置更新自动选择与设备匹配的安装包，无匹配时使用通用包\n• 修复: 「播完整首再停」在等待自然播完期间可能被提前触发或与退出冲突的问题",
+  "changelog": "v1.0.2701021259 (2027-01-02)\n• 修复: 下载到本地的歌曲丢失高潮标记的问题",
   "force": false,
   "minRequiredCode": 0,
   "artifacts": [
@@ -14,56 +14,56 @@
       "abi": "arm64-v8a",
       "standalone": true,
       "downloadUrls": [
-        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-arm64-v8a.apk",
-        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-arm64-v8a.apk",
-        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-arm64-v8a.apk"
+        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-arm64-v8a.apk",
+        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-arm64-v8a.apk",
+        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-arm64-v8a.apk"
       ],
-      "size": 40190567,
-      "sha256": "170705943a8587ac2af816c9d33f4ac7123d4c355e99c12db30ceb3921cfb93d"
+      "size": 40211047,
+      "sha256": "6bc428a69a63cd621e0f8aa1c0a40d69f60528a6df87c39055ae1c60c44371f3"
     },
     {
       "abi": "armeabi-v7a",
       "standalone": true,
       "downloadUrls": [
-        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-armeabi-v7a.apk",
-        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-armeabi-v7a.apk",
-        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-armeabi-v7a.apk"
+        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-armeabi-v7a.apk",
+        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-armeabi-v7a.apk",
+        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-armeabi-v7a.apk"
       ],
-      "size": 39457462,
-      "sha256": "e88311ac48c831b41cacc9f6913c8a943a849547c0ac0fc00e0784e9d2b4e461"
+      "size": 39477942,
+      "sha256": "ad1fbb13b8c0682250f8685a29696eacf8156bd75ad39e228b3f28f8bb40fdb3"
     },
     {
       "abi": "x86_64",
       "standalone": true,
       "downloadUrls": [
-        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-x86_64.apk",
-        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-x86_64.apk",
-        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-x86_64.apk"
+        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-x86_64.apk",
+        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-x86_64.apk",
+        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-x86_64.apk"
       ],
-      "size": 43668023,
-      "sha256": "52fbfc2620423573d46d8972321ce7c7c6c8ca53bba020dbf4fbf0d5502beec1"
+      "size": 43692599,
+      "sha256": "eb9e73f656ffb84de7f826f7daec2c7c151470b22a54bbfb8f04fbdb4b23844d"
     },
     {
       "abi": "x86",
       "standalone": true,
       "downloadUrls": [
-        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-x86.apk",
-        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-x86.apk",
-        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-x86.apk"
+        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-x86.apk",
+        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-x86.apk",
+        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-x86.apk"
       ],
-      "size": 42840583,
-      "sha256": "527a4ec8f980a56dd2713e4f1d97686067a8fda2aaf8b5e8742144b5b7c5e6e0"
+      "size": 42861063,
+      "sha256": "d63c1a37efc61dc2040d32af736d94d63121117fa68abdcaa2e1f33cf6e7809e"
     },
     {
       "abi": "universal",
       "standalone": true,
       "downloadUrls": [
-        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-universal.apk",
-        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-universal.apk",
-        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701020931/MusicPlayer-v1.0.2701020931-universal.apk"
+        "https://gh-proxy.com/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-universal.apk",
+        "https://ghproxy.net/https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-universal.apk",
+        "https://github.com/honchenc/MusicPlayer/releases/download/v1.0.2701021259/MusicPlayer-v1.0.2701021259-universal.apk"
       ],
-      "size": 116316398,
-      "sha256": "cf59eb4f2d4d8ccd5c59eea4d03fcdf141d7de6731e02f5f7cff16829092dd48"
+      "size": 116336878,
+      "sha256": "d186cc2d6da99e07040d6dc0bb07ded1c2b88db8a0c689f977da57a9a4878c46"
     }
   ]
 }
